@@ -6,22 +6,22 @@ I am a software engineer in Orlando, Florida. I build with AI tools, and I show 
 
 ## The five crystals
 
-<img src="assets/crystal-1.svg" width="18" align="absmiddle" alt="red crystal">&nbsp; **one-app-100-looks**<br>
-The same small to-do app in many looks. Each look is one CSS file and one page a coding agent can follow.
+<img src="assets/crystal-1.svg" width="18" align="absmiddle" alt="red crystal">&nbsp; **[one-app-100-looks](https://github.com/vanthienha199/one-app-100-looks)**<br>
+100 looks for your app. Each one is a DESIGN.md that a coding agent can follow, and one sentence is enough to use it.
 
-<img src="assets/crystal-2.svg" width="18" align="absmiddle" alt="amber crystal">&nbsp; **repo-beetles**<br>
+<img src="assets/crystal-2.svg" width="18" align="absmiddle" alt="amber crystal">&nbsp; **[repo-beetles](https://github.com/vanthienha199/repo-beetles)**<br>
 Every repo you own becomes a beetle, pinned in a museum drawer.
 
-<img src="assets/crystal-3.svg" width="18" align="absmiddle" alt="green crystal">&nbsp; **just-one-html**<br>
+<img src="assets/crystal-3.svg" width="18" align="absmiddle" alt="green crystal, not set yet">&nbsp; **just-one-html**<br>
 I opened apps that say they are one HTML file, with the network off, and counted how many really work alone.
 
-<img src="assets/crystal-4.svg" width="18" align="absmiddle" alt="blue crystal">&nbsp; **ten-second-burglar**<br>
+<img src="assets/crystal-4.svg" width="18" align="absmiddle" alt="blue crystal">&nbsp; **[ten-second-burglar](https://github.com/vanthienha199/ten-second-burglar)**<br>
 One readable file shows what a bad package could take from your laptop. It counts what lies open and takes nothing.
 
-<img src="assets/crystal-5.svg" width="18" align="absmiddle" alt="violet crystal">&nbsp; **ram-rent**<br>
+<img src="assets/crystal-5.svg" width="18" align="absmiddle" alt="violet crystal">&nbsp; **[ram-rent](https://github.com/vanthienha199/ram-rent)**<br>
 Every app pays rent for the RAM it holds. One command prints the bill.
 
-They open one at a time, one each week, starting in January.
+Four are open. The green one opens when its count has been checked again.
 
 ## Already open
 
