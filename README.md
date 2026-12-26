@@ -18,8 +18,7 @@ One readable file shows what a bad package could take from your laptop. It count
 <img src="assets/crystal-5.svg" width="18" align="absmiddle" alt="violet crystal">&nbsp; **[ram-rent](https://github.com/vanthienha199/ram-rent)**<br>
 Every app pays rent for the RAM it holds. One command prints the bill.
 
-<img src="assets/crystal-3.svg" width="18" align="absmiddle" alt="green crystal, not set yet">&nbsp; **just-one-html** (in the works)<br>
-I opened apps that say they are one HTML file, with the network off, and counted how many really work alone.
+<img src="assets/crystal-3.svg" width="18" align="absmiddle" alt="green crystal, not set yet">&nbsp; **In the works**
 
 ## Already open
 
